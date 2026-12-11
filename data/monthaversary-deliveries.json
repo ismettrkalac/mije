@@ -33,5 +33,10 @@
     "status": "sent",
     "messageId": "<3e3a9019-c18c-84f8-627b-d1c328de9a22@gmail.com>",
     "sentAt": "2026-12-11T09:49:13.208Z"
+  },
+  "emina:2026-12": {
+    "status": "sent",
+    "messageId": "<3c283b18-39c8-c4bd-2023-fe3f37b8bd4d@gmail.com>",
+    "sentAt": "2026-12-11T09:49:15.541Z"
   }
 }
