@@ -28,5 +28,10 @@
     "status": "sent",
     "messageId": "<95d659e6-c518-d08a-b044-77ec46d6e517@gmail.com>",
     "sentAt": "2026-11-11T09:49:17.154Z"
+  },
+  "ismet:2026-12": {
+    "status": "sent",
+    "messageId": "<3e3a9019-c18c-84f8-627b-d1c328de9a22@gmail.com>",
+    "sentAt": "2026-12-11T09:49:13.208Z"
   }
 }
